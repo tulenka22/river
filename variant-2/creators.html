@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Создатели — Очаг</title>
+  <meta name="description" content="Авторы экспозиции «Очаг»: Артём Батюшкин и Денис Трифонов — участники создания сайта о культуре и обрядах народов Обь-Иртышского бассейна.">
+  <meta property="og:title" content="Создатели — Очаг">
+  <meta property="og:description" content="Авторы экспозиции «Очаг»: Артём Батюшкин и Денис Трифонов.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="theme-color" content="#0E0D0B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E0D0B'/%3E%3Cpath d='M32 9c8 12 13 19 13 27a13 13 0 0 1-26 0c0-8 5-15 13-27z' fill='%23E0663A'/%3E%3Cpath d='M32 28c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11z' fill='%23E0B05E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top" class="page-creators">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html#top">
+        <span class="brand__name">ОЧАГ</span>
+        <span class="brand__slash" aria-hidden="true">/</span>
+        <span class="brand__sub">Обь–Иртыш</span>
+      </a>
+      <nav class="topbar__nav" aria-label="Навигация по сайту">
+        <button class="toc-open" type="button" aria-haspopup="dialog" aria-controls="toc-dialog" data-toc-open>Оглавление</button>
+        <a class="topbar__link" href="creators.html" aria-current="page">Создатели</a>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+  </header>
+
+  <div class="shell">
+    <main id="main" class="creators" tabindex="-1">
+      <header class="creators__head">
+        <img class="creators__avatar" src="../assets/channels4_profile.webp" alt="Логотип-аватар: человек в очках за ноутбуком со знаком кода" width="900" height="900" loading="lazy" decoding="async">
+        <div class="creators__intro">
+          <p class="rubric">Авторы экспозиции</p>
+          <h1>Участники создания данного сайта</h1>
+        </div>
+      </header>
+
+      <div class="creators__grid">
+        <article class="creator" aria-labelledby="creator-artyom">
+          <figure class="creator__photo">
+            <img src="../assets/artyom.webp" alt="Портрет Артёма: молодой человек в очках за столом с ноутбуком и телефоном" width="960" height="1280" loading="lazy" decoding="async">
+          </figure>
+          <div class="creator__panel">
+            <p class="creator__role">Российский программист</p>
+            <h2 class="creator__name" id="creator-artyom">Артём Батюшкин</h2>
+            <p class="creator__bio">Именно он в будущем создаст то, что перевернёт нашу индустрию и сделает Россию мировым <em>IT-центром</em>. Умение работать в команде, лидерские качества, ответственность, всё это есть в этом человеке. Именно он движет нашей группой, и именно он сплотил нас в начале первого года обучения.</p>
+          </div>
+        </article>
+
+        <article class="creator" aria-labelledby="creator-denis">
+          <figure class="creator__photo">
+            <img src="../assets/denis.webp" alt="Портрет Дениса: молодой человек со светлыми волосами в чёрной футболке и маске" width="960" height="1280" loading="lazy" decoding="async">
+          </figure>
+          <div class="creator__panel">
+            <p class="creator__role">Будущий программист</p>
+            <h2 class="creator__name" id="creator-denis">Денис Трифонов</h2>
+            <p class="creator__bio">И в школе, и в колледже старался и старается хорошо учиться и проявлять активность. На каждую группу есть очень мало таких отличников, или вовсе нет. Быть лучшим в чём-то одном - всегда хорошо. Уметь очень многое, но на среднем уровне - замечательно. Но быть лучшим во многом - превосходно. Если он чего-то хочет, то всегда добьётся этого.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="creators__foot">
+        <a class="btn btn--ghost" href="index.html">← Вернуться в экспозицию</a>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="toc" id="toc-dialog" aria-labelledby="toc-title">
+    <div class="toc__inner">
+      <header class="toc__head">
+        <img class="toc__emblem" src="../assets/gerb.webp" alt="Герб Югры с лентой «ЮГРА»" width="1379" height="1600" loading="lazy" decoding="async">
+        <div class="toc__heading">
+          <p class="rubric">Этнографическая экспозиция</p>
+          <h2 id="toc-title">Оглавление</h2>
+        </div>
+        <button class="toc__close" type="button" data-toc-close aria-label="Закрыть оглавление"><span aria-hidden="true">✕</span><span class="toc__close-text">Закрыть</span></button>
+      </header>
+      <nav aria-label="Главы экспозиции">
+        <ol class="toc__list">
+          <li class="toc__item"><a class="toc__link" href="index.html#vvedenie"><span class="toc__thumb"><img src="../assets/priroda.webp" alt="" width="1024" height="491" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">01</span><span class="toc__name">Введение</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#mirovozzrenie"><span class="toc__thumb"><img src="../assets/animiszm.webp" alt="" width="566" height="507" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">02</span><span class="toc__name">Верования</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#zhivotnye"><span class="toc__thumb"><img src="../assets/olen.webp" alt="" width="1002" height="668" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">03</span><span class="toc__name">Священные животные</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#prazdniki"><span class="toc__thumb"><img src="../assets/e6022bdc456cab365565ab6b44cb8deb.webp" alt="" width="722" height="539" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">04</span><span class="toc__name">Праздники и обряды</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#zanyatiya"><span class="toc__thumb"><img src="../assets/20260407_120327.webp" alt="" width="1600" height="1314" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">05</span><span class="toc__name">Традиционные занятия</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#remesla"><span class="toc__thumb"><img src="../assets/kover.webp" alt="" width="1200" height="675" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">06</span><span class="toc__name">Ремёсла</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#yazyk"><span class="toc__thumb"><img src="../assets/hanti1.webp" alt="" width="581" height="581" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">07</span><span class="toc__name">Язык и фольклор</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#ritualy"><span class="toc__thumb"><img src="../assets/vetko.webp" alt="" width="1073" height="604" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">08</span><span class="toc__name">Ритуалы</span></span></a></li>
+          <li class="toc__item"><a class="toc__link" href="index.html#sokhranenie"><span class="toc__thumb"><img src="../assets/grantmather.webp" alt="" width="464" height="837" loading="lazy" decoding="async"></span><span class="toc__meta"><span class="toc__num" aria-hidden="true">09</span><span class="toc__name">Сохранение традиций</span></span></a></li>
+        </ol>
+      </nav>
+      <div class="toc__foot">
+        <a class="toc__extra" href="index.html#zaklyuchenie">Заключение</a>
+        <a class="toc__extra" href="index.html#istochniki">Источники</a>
+        <a class="toc__extra" href="index.html">В начало экспозиции</a>
+        <span class="toc__hint">Esc — закрыть</span>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

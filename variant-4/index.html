@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Культура, традиции и обряды народов Обь-Иртышского бассейна — Речная тропа</title>
+  <meta name="description" content="Речная тропа: девять остановок вдоль Оби и Иртыша о культуре, верованиях, праздниках, ремёслах и языке ханты, манси, ненцев, селькупов и сибирских татар.">
+  <meta property="og:title" content="Культура, традиции и обряды народов Обь-Иртышского бассейна">
+  <meta property="og:description" content="Сюжетный лонгрид-путешествие по девяти остановкам вдоль Оби и Иртыша: от мировоззрения обских угров и сибирских татар до сохранения живой традиции.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="theme-color" content="#123E47">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%23123E47'/%3E%3Cpath%20d='M8%2040c8-8%2016-8%2024%200s16%208%2024%200'%20fill='none'%20stroke='%23F2F5EE'%20stroke-width='5'%20stroke-linecap='round'/%3E%3Ccircle%20cx='32'%20cy='19'%20r='6'%20fill='%23A44227'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <div class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a class="topbar__brand" href="#top">Речная тропа</a>
+      <p class="topbar__now"><span id="nowText"></span></p>
+      <a class="topbar__route" href="#marshrut">Маршрут</a>
+    </div>
+    <div class="topbar__progress" aria-hidden="true"><span id="progressFill"></span></div>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="hero__text">
+      <p class="hero__rubric">
+        <img class="hero__gerb" src="../assets/gerb.webp" width="44" height="51" alt="Герб Югры с лентой «ЮГРА»" decoding="async">
+        <span>Маршрут · 9 остановок</span>
+      </p>
+      <h1>Культура, традиции и обряды народов Обь-Иртышского бассейна</h1>
+      <p class="hero__lead">Девять остановок вдоль Оби и Иртыша — о том, как ханты, манси, ненцы, селькупы и сибирские татары веками живут в согласии с рекой, тайгой и сменой сезонов.</p>
+      <div class="hero__actions">
+        <a class="btn btn--light" href="#vvedenie">Начать путь <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" href="creators.html">Создатели</a>
+      </div>
+    </div>
+    <div class="hero__media">
+      <img src="../assets/hanti2.webp" width="1600" height="900" alt="Упряжка из трёх северных оленей с нартами на заснеженной равнине, в нартах — погонщик и пассажиры" fetchpriority="high" decoding="async">
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="route" id="marshrut" aria-labelledby="marshrut-title">
+      <div class="wrap">
+        <div class="route__head">
+          <h2 class="route__title" id="marshrut-title">Маршрут</h2>
+          <p class="route__sub">Девять остановок вдоль Оби и Иртыша</p>
+        </div>
+        <ol class="route__list" aria-label="Лента маршрута: девять остановок">
+          <li class="route__item"><a class="route__link" href="#vvedenie" data-stop="01"><span class="route__num">01</span><span class="route__name">Введение</span></a></li>
+          <li class="route__item"><a class="route__link" href="#mirovozzrenie" data-stop="02"><span class="route__num">02</span><span class="route__name">Мировоззрение</span></a></li>
+          <li class="route__item"><a class="route__link" href="#zhivotnye" data-stop="03"><span class="route__num">03</span><span class="route__name">Священные животные</span></a></li>
+          <li class="route__item"><a class="route__link" href="#prazdniki" data-stop="04"><span class="route__num">04</span><span class="route__name">Праздники и обряды</span></a></li>
+          <li class="route__item"><a class="route__link" href="#zanyatiya" data-stop="05"><span class="route__num">05</span><span class="route__name">Традиционные занятия</span></a></li>
+          <li class="route__item"><a class="route__link" href="#remesla" data-stop="06"><span class="route__num">06</span><span class="route__name">Ремёсла и искусство</span></a></li>
+          <li class="route__item"><a class="route__link" href="#yazyk" data-stop="07"><span class="route__num">07</span><span class="route__name">Язык</span></a></li>
+          <li class="route__item"><a class="route__link" href="#ritualy" data-stop="08"><span class="route__num">08</span><span class="route__name">Ритуалы</span></a></li>
+          <li class="route__item"><a class="route__link" href="#sokhranenie" data-stop="09"><span class="route__num">09</span><span class="route__name">Сохранение традиций</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Часть 1: остановки 01–02 ===== -->
+    <div class="band">
+      <div class="band__inner wrap">
+        <nav class="rail" aria-label="Маршрут по остановкам">
+          <p class="rail__title">Маршрут</p>
+          <ol class="rail__list">
+            <li><a class="rail__link" href="#vvedenie" data-stop="01"><span class="rail__num">01</span><span class="rail__name">Введение</span></a></li>
+            <li><a class="rail__link" href="#mirovozzrenie" data-stop="02"><span class="rail__num">02</span><span class="rail__name">Мировоззрение</span></a></li>
+            <li><a class="rail__link" href="#zhivotnye" data-stop="03"><span class="rail__num">03</span><span class="rail__name">Священные животные</span></a></li>
+            <li><a class="rail__link" href="#prazdniki" data-stop="04"><span class="rail__num">04</span><span class="rail__name">Праздники и обряды</span></a></li>
+            <li><a class="rail__link" href="#zanyatiya" data-stop="05"><span class="rail__num">05</span><span class="rail__name">Традиционные занятия</span></a></li>
+            <li><a class="rail__link" href="#remesla" data-stop="06"><span class="rail__num">06</span><span class="rail__name">Ремёсла и искусство</span></a></li>
+            <li><a class="rail__link" href="#yazyk" data-stop="07"><span class="rail__num">07</span><span class="rail__name">Язык</span></a></li>
+            <li><a class="rail__link" href="#ritualy" data-stop="08"><span class="rail__num">08</span><span class="rail__name">Ритуалы</span></a></li>
+            <li><a class="rail__link" href="#sokhranenie" data-stop="09"><span class="rail__num">09</span><span class="rail__name">Сохранение традиций</span></a></li>
+          </ol>
+          <ul class="rail__extra">
+            <li><a href="#zaklyuchenie">Заключение</a></li>
+            <li><a href="#istochniki">Источники</a></li>
+            <li><a href="creators.html">Создатели</a></li>
+          </ul>
+        </nav>
+
+        <div class="stops">
+
+          <section class="stop" id="vvedenie" data-stop="01" data-title="Введение" aria-labelledby="vvedenie-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">01</span><span class="stop__meta">Остановка 01 · Исток</span></p>
+              <h2 class="stop__title" id="vvedenie-title">Введение</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">Обь-Иртышский бассейн — обширный регион Западной Сибири, где на протяжении тысячелетий формировалась уникальная культура коренных народов: ханты, манси, ненцев, селькупов, а также русских старожилов. Их духовная и материальная культура глубоко связана с природными циклами, анимистическими верованиями и традиционным хозяйством.</p>
+                <div class="opening">
+                  <figure>
+                    <div class="ph opening__portrait"><img src="../assets/grantmather.webp" width="464" height="837" alt="Пожилая женщина в традиционной одежде на фоне леса" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Пожилая женщина в традиционной одежде на фоне леса</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph opening__land"><img src="../assets/priroda.webp" width="1024" height="491" alt="Таёжный лес и извилистая река с высоты" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Таёжный лес и извилистая река с высоты</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="stop" id="mirovozzrenie" data-stop="02" data-title="Мировоззрение" aria-labelledby="mirovozzrenie-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">02</span><span class="stop__meta">Остановка 02 · Стоянка «Три мира»</span></p>
+              <h2 class="stop__title" id="mirovozzrenie-title">Мировоззрение и духовная культура</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">У обских угров и сибирских татар мир устроен по-разному, но в основе обоих взглядов — природа и почитание её хозяев.</p>
+
+                <div class="keys" aria-label="Три ключа к мировоззрению">
+                  <figure>
+                    <div class="ph"><img src="../assets/animiszm.webp" width="566" height="507" alt="Деревянная фигурка-идол с поднятыми руками" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption"><span class="caption__tag">Анимизм</span>Деревянная фигурка-идол с поднятыми руками</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/shaman.webp" width="1077" height="713" alt="Мужчина в меховой шапке с бубном" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption"><span class="caption__tag">Шаманизм</span>Мужчина в меховой шапке с бубном</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/nenchi.webp" width="1280" height="720" alt="Двое в национальной одежде с бубном у костра" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption"><span class="caption__tag">Синкретизм</span>Двое в национальной одежде с бубном у костра</figcaption>
+                  </figure>
+                </div>
+
+                <h3 class="subhead">Ханты и Манси (Обские угры)</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Три мира</p>
+                    <p class="note__title">Три яруса мира</p>
+                    <p class="note__text">Мир в представлениях обских угров (ханты и манси) делится на три яруса: Верхний (небесный, где обитает верховный бог Торум), Средний (земной, мир людей) и Нижний (подземный, царство злых сил).</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Анимизм</p>
+                    <p class="note__title">Анимизм</p>
+                    <p class="note__text">Сохраняется анимизм — вера в одушевлённость природы: у каждой реки, дерева, горы есть свой дух-хозяин.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">03 · Душа</p>
+                    <p class="note__title">Многосоставность души</p>
+                    <p class="note__text">Угров отличает вера в то, что у мужчины 5 душ, а у женщины — 4. Одна из душ после смерти может реинкарнировать в новорожденного того же рода, что делает родовую преемственность почти физической.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">04 · Двоеверие</p>
+                    <p class="note__title">Православие и традиция</p>
+                    <p class="note__text">Формально большинство коренных жителей крещены в православие, однако традиционные верования (шаманизм, культ предков, почитание духов) сохраняются и переплетаются с христианством.</p>
+                  </li>
+                </ul>
+
+                <div class="trio">
+                  <figure>
+                    <div class="ph"><img src="../assets/7655f9b449546995dc28196e40c5cdac.webp" width="500" height="331" alt="Мужчина в традиционной меховой одежде с бубном в осеннем лесу" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Мужчина в традиционной меховой одежде с бубном в осеннем лесу</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/b294cdd8e810f5caa8a86688734b32a0.webp" width="1126" height="750" alt="Двое юношей в традиционной одежде с бубнами на фоне заснеженных елей" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Двое юношей в традиционной одежде с бубнами на фоне заснеженных елей</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/be08a7bcb2c41ff17e4be9451f075cb4.webp" width="900" height="524" alt="Люди в национальных костюмах с бубнами у костра" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Люди в национальных костюмах с бубнами у костра</figcaption>
+                  </figure>
+                </div>
+
+                <h3 class="subhead">Сибирские татары</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">05 · Ислам</p>
+                    <p class="note__title">Ислам суннитского толка</p>
+                    <p class="note__text">Их мировоззрение строится на исламе суннитского толка, который пришел в Сибирь в XIV–XV веках. Однако ислам здесь приобрел специфическую форму.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">06 · Астана</p>
+                    <p class="note__title">Культ святых (Астана)</p>
+                    <p class="note__text">Почитание захоронений миссионеров, пришедших из Бухары. Эти места считаются сакральными центрами.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">07 · Реликты</p>
+                    <p class="note__title">Тенгрианские реликты</p>
+                    <p class="note__text">Сохранились отголоски древних верований в духов-хозяев дома (ой иясе), воды (су иясе) и леса (урман иясе).</p>
+                  </li>
+                </ul>
+
+                <div class="trio">
+                  <figure>
+                    <div class="ph"><img src="../assets/63145_original.webp" width="640" height="452" alt="Четверо в татарских национальных костюмах в помещении" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Четверо в татарских национальных костюмах в помещении</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/3b227094-5648-5b74-bcd0-6ec8c8c4e308.webp" width="1500" height="1000" alt="Пять женщин в синих татарских платьях и головных уборах у бревенчатой стены" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Пять женщин в синих татарских платьях и головных уборах у бревенчатой стены</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/2114c9c7-6921-543f-a85a-8b9021d73e0b.webp" width="1344" height="768" alt="Две пожилые женщины в татарских национальных костюмах и расшитых головных уборах" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Две пожилые женщины в татарских национальных костюмах и расшитых головных уборах</figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <aside class="stop__aside" aria-label="Полевая заметка">
+                <div class="fieldnote">
+                  <p class="fieldnote__label">Полевая заметка · 02</p>
+                  <p class="fieldnote__big">5 / 4</p>
+                  <p class="fieldnote__text">души у мужчины и женщины — по представлениям обских угров.</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Глубина: три мира ===== -->
+    <section class="deep" aria-label="Три яруса мира">
+      <div class="wrap deep__inner">
+        <p class="deep__label">Глубина · Схема трёх миров</p>
+        <p class="deep__statement">Мир в представлениях обских угров делится на три яруса:</p>
+        <dl class="worlds">
+          <div class="worlds__item"><dt>Верхний</dt><dd>Небесный, где обитает верховный бог Торум.</dd></div>
+          <div class="worlds__item"><dt>Средний</dt><dd>Земной, мир людей.</dd></div>
+          <div class="worlds__item"><dt>Нижний</dt><dd>Подземный, царство злых сил.</dd></div>
+        </dl>
+        <p class="deep__quote">«У каждой реки, дерева, горы есть свой дух-хозяин»</p>
+      </div>
+    </section>
+
+    <!-- ===== Часть 2: остановки 03–04 ===== -->
+    <div class="band">
+      <div class="band__inner wrap">
+        <nav class="rail" aria-label="Маршрут по остановкам">
+          <p class="rail__title">Маршрут</p>
+          <ol class="rail__list">
+            <li><a class="rail__link" href="#vvedenie" data-stop="01"><span class="rail__num">01</span><span class="rail__name">Введение</span></a></li>
+            <li><a class="rail__link" href="#mirovozzrenie" data-stop="02"><span class="rail__num">02</span><span class="rail__name">Мировоззрение</span></a></li>
+            <li><a class="rail__link" href="#zhivotnye" data-stop="03"><span class="rail__num">03</span><span class="rail__name">Священные животные</span></a></li>
+            <li><a class="rail__link" href="#prazdniki" data-stop="04"><span class="rail__num">04</span><span class="rail__name">Праздники и обряды</span></a></li>
+            <li><a class="rail__link" href="#zanyatiya" data-stop="05"><span class="rail__num">05</span><span class="rail__name">Традиционные занятия</span></a></li>
+            <li><a class="rail__link" href="#remesla" data-stop="06"><span class="rail__num">06</span><span class="rail__name">Ремёсла и искусство</span></a></li>
+            <li><a class="rail__link" href="#yazyk" data-stop="07"><span class="rail__num">07</span><span class="rail__name">Язык</span></a></li>
+            <li><a class="rail__link" href="#ritualy" data-stop="08"><span class="rail__num">08</span><span class="rail__name">Ритуалы</span></a></li>
+            <li><a class="rail__link" href="#sokhranenie" data-stop="09"><span class="rail__num">09</span><span class="rail__name">Сохранение традиций</span></a></li>
+          </ol>
+          <ul class="rail__extra">
+            <li><a href="#zaklyuchenie">Заключение</a></li>
+            <li><a href="#istochniki">Источники</a></li>
+            <li><a href="creators.html">Создатели</a></li>
+          </ul>
+        </nav>
+
+        <div class="stops">
+
+          <section class="stop" id="zhivotnye" data-stop="03" data-title="Священные животные" aria-labelledby="zhivotnye-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">03</span><span class="stop__meta">Остановка 03 · Лесная стоянка</span></p>
+              <h2 class="stop__title" id="zhivotnye-title">Священные животные</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">Четыре образа, в которых природа говорит с человеком: медведь, лебедь, ворона и северный олень.</p>
+                <div class="passports">
+                  <article class="passport">
+                    <div class="passport__media"><img src="../assets/bear.webp" width="570" height="350" alt="Голова медведя, украшенная бисером и тканью" loading="lazy" decoding="async"></div>
+                    <p class="passport__label">03 · Медведь</p>
+                    <h3 class="passport__name">Медведь</h3>
+                    <p class="passport__text">Считается «младшим братом» человека, сыном верховного бога Торума и прародительницы. Олицетворяет справедливость, силу и связь миров.</p>
+                  </article>
+                  <article class="passport">
+                    <div class="passport__media"><img src="../assets/lebed.webp" width="480" height="319" alt="Белые лебеди на воде" loading="lazy" decoding="async"></div>
+                    <p class="passport__label">03 · Лебедь</p>
+                    <h3 class="passport__name">Лебедь</h3>
+                    <p class="passport__text">Священная птица, символ чистоты и связи с небесными силами. Обряды «Встреча и проводы лебедя» проводятся у священного места Калташ Ими.</p>
+                  </article>
+                  <article class="passport">
+                    <div class="passport__media"><img src="../assets/vorona.webp" width="1200" height="852" alt="Чёрная ворона на снегу" loading="lazy" decoding="async"></div>
+                    <p class="passport__label">03 · Ворона</p>
+                    <h3 class="passport__name">Ворона</h3>
+                    <p class="passport__text">Покровительница женщин и детей, вестница весны и возрождения жизни.</p>
+                  </article>
+                  <article class="passport">
+                    <div class="passport__media"><img src="../assets/olen.webp" width="1002" height="668" alt="Северные олени в упряжке на снегу" loading="lazy" decoding="async"></div>
+                    <p class="passport__label">03 · Олень</p>
+                    <h3 class="passport__name">Олень</h3>
+                    <p class="passport__text">Основа жизни оленеводов, символ выносливости и благополучия.</p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="stop" id="prazdniki" data-stop="04" data-title="Праздники и обряды" aria-labelledby="prazdniki-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">04</span><span class="stop__meta">Остановка 04 · Стоянка «Колесо года»</span></p>
+              <h2 class="stop__title" id="prazdniki-title">Календарные праздники и обряды</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">Календарь обских угров и сибирских татар — это череда обрядов, отмечающих поворот года: от встречи весны до проводов лебедя.</p>
+
+                <h3 class="subhead">Ханты и манси</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Весна</p>
+                    <p class="note__title">Вороний день</p>
+                    <p class="note__text">Вурна Хатл / Урине хотэл эква — главный праздник прихода весны, отмечается в апреле с прилётом ворон. Запрещается шить, рубить лес. На берёзы вешают калачи, лоскутки ткани с монетами, просят благополучия для детей.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Вода</p>
+                    <p class="note__title">Праздник Водяного царя (Виткуля)</p>
+                    <p class="note__text">Отмечается в мае после вскрытия рек. Духу-хозяину водоёмов ставят стол с угощениями, чай выливают в воду, смачивают волосы — только после этого можно спускать лодки.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">03 · Лебедь</p>
+                    <p class="note__title">Проводы Лебедя</p>
+                    <p class="note__text">Сакральный обряд, когда у священного места разжигают костёр, бросают в него монеты и поют песни, провожая лебедей на юг.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">04 · Медведь</p>
+                    <p class="note__title">Медвежьи игрища</p>
+                    <p class="note__text">Центральный обряд ханты и манси, длящийся 4–5 дней после добычи медведя. Медведя вносят в дом в «жертвенной позе», украшают, устраивают представления, исполняют до 300 песен и танцев, затем мясо делят и съедают. Ритуал снимает вину за убийство «брата» и обеспечивает благополучие.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">05 · Олень</p>
+                    <p class="note__title">День оленевода (февраль)</p>
+                    <p class="note__text">Современный праздник с гонками на оленьих упряжках, прыжками через нарты, стрельбой, метанием топора.</p>
+                  </li>
+                </ul>
+
+                <div class="trio">
+                  <figure>
+                    <div class="ph"><img src="../assets/e6022bdc456cab365565ab6b44cb8deb.webp" width="722" height="539" alt="Женщина в костюме птицы с расправленными крыльями танцует, вокруг участники в национальных костюмах" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Женщина в костюме птицы с расправленными крыльями танцует, вокруг участники в национальных костюмах</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/d54938b4f0be4ad31267eaffc9c785d3.webp" width="1280" height="597" alt="Мужчина в национальном костюме с бубном у чума, вокруг женщины в ярких платках" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Мужчина в национальном костюме с бубном у чума, вокруг женщины в ярких платках</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/be08a7bcb2c41ff17e4be9451f075cb4.webp" width="900" height="524" alt="Люди в национальных костюмах с бубнами у костра" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Люди в национальных костюмах с бубнами у костра</figcaption>
+                  </figure>
+                </div>
+
+                <h3 class="subhead">Сибирские татары</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">06 · Навруз</p>
+                    <p class="note__title">Амаль (Навруз)</p>
+                    <p class="note__text">День весеннего равноденствия. Традиционно дети обходили дома, собирая угощения, а взрослые готовили ритуальную кашу из злаков. Это символ надежды на плодородие.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">07 · Сабантуй</p>
+                    <p class="note__title">Сабантуй</p>
+                    <p class="note__text">Главный народный праздник. Основная часть — спортивные состязания: борьба на поясах (куреш), бег в мешках, конные скачки. Это способ демонстрации силы и сплочения общины.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">08 · Память</p>
+                    <p class="note__title">Цым (Цым пайрам)</p>
+                    <p class="note__text">Один из древнейших обрядов сибирских татар, посвящённый поминовению предков. Он проводится в период, когда почва полностью освобождается от снежного покрова после ледохода на реках, обычно в конце апреля — начале мая.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">09 · Грачи</p>
+                    <p class="note__title">Каргатуй («Грачиная свадьба»)</p>
+                    <p class="note__text">Традиционный татарский праздник, который посвящён встрече весны и пробуждению природы после зимы.</p>
+                  </li>
+                </ul>
+
+                <div class="trio">
+                  <figure>
+                    <div class="ph"><img src="../assets/e3386dc025e210969fb674b0c0b4885a.webp" width="1200" height="800" alt="Сцена на празднике с баннером «Сабантуй»: артисты в национальных костюмах и дети в белом" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Сцена на празднике с баннером «Сабантуй»: артисты в национальных костюмах и дети в белом</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/343434343.webp" width="1024" height="677" alt="Праздник Сабантуй на поляне: женщины в ярких костюмах танцуют, вокруг толпа и палатки" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Праздник Сабантуй на поляне: женщины в ярких костюмах танцуют, вокруг толпа и палатки</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/KYMnV1639986830.webp" width="1280" height="853" alt="Участники в татарских национальных костюмах на празднике, мужчины с флагом" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Участники в татарских национальных костюмах на празднике, мужчины с флагом</figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <aside class="stop__aside" aria-label="Полевая заметка">
+                <div class="fieldnote">
+                  <p class="fieldnote__label">Полевая заметка · 04</p>
+                  <p class="fieldnote__big">300</p>
+                  <p class="fieldnote__text">песен и танцев исполняют на Медвежьих игрищах, которые длятся 4–5 дней после добычи медведя.</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Глубина: цитата ===== -->
+    <section class="deep" aria-label="Цитата о медвежьем обряде">
+      <div class="wrap deep__inner">
+        <p class="deep__label">Глубина · Цитата</p>
+        <blockquote class="pullquote">
+          <p>«Ритуал снимает вину за убийство „брата“ и обеспечивает благополучие»</p>
+          <footer>Медвежьи игрища · ханты и манси</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===== Часть 3: остановки 05–08 ===== -->
+    <div class="band">
+      <div class="band__inner wrap">
+        <nav class="rail" aria-label="Маршрут по остановкам">
+          <p class="rail__title">Маршрут</p>
+          <ol class="rail__list">
+            <li><a class="rail__link" href="#vvedenie" data-stop="01"><span class="rail__num">01</span><span class="rail__name">Введение</span></a></li>
+            <li><a class="rail__link" href="#mirovozzrenie" data-stop="02"><span class="rail__num">02</span><span class="rail__name">Мировоззрение</span></a></li>
+            <li><a class="rail__link" href="#zhivotnye" data-stop="03"><span class="rail__num">03</span><span class="rail__name">Священные животные</span></a></li>
+            <li><a class="rail__link" href="#prazdniki" data-stop="04"><span class="rail__num">04</span><span class="rail__name">Праздники и обряды</span></a></li>
+            <li><a class="rail__link" href="#zanyatiya" data-stop="05"><span class="rail__num">05</span><span class="rail__name">Традиционные занятия</span></a></li>
+            <li><a class="rail__link" href="#remesla" data-stop="06"><span class="rail__num">06</span><span class="rail__name">Ремёсла и искусство</span></a></li>
+            <li><a class="rail__link" href="#yazyk" data-stop="07"><span class="rail__num">07</span><span class="rail__name">Язык</span></a></li>
+            <li><a class="rail__link" href="#ritualy" data-stop="08"><span class="rail__num">08</span><span class="rail__name">Ритуалы</span></a></li>
+            <li><a class="rail__link" href="#sokhranenie" data-stop="09"><span class="rail__num">09</span><span class="rail__name">Сохранение традиций</span></a></li>
+          </ol>
+          <ul class="rail__extra">
+            <li><a href="#zaklyuchenie">Заключение</a></li>
+            <li><a href="#istochniki">Источники</a></li>
+            <li><a href="creators.html">Создатели</a></li>
+          </ul>
+        </nav>
+
+        <div class="stops">
+
+          <section class="stop" id="zanyatiya" data-stop="05" data-title="Традиционные занятия" aria-labelledby="zanyatiya-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">05</span><span class="stop__meta">Остановка 05 · Промысловая стоянка</span></p>
+              <h2 class="stop__title" id="zanyatiya-title">Традиционные занятия</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">Тайга и река кормили, одевали и лечили: от рыболовства и оленеводства до земледелия и торговли.</p>
+
+                <h3 class="subhead">Ханты и Манси</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Рыболовство</p>
+                    <p class="note__title">Рыболовство</p>
+                    <p class="note__text">Основа жизни: ловят муксуна, нельму, осетра, щуку, хариуса на Оби, Иртыше и их притоках.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Охота</p>
+                    <p class="note__title">Охота</p>
+                    <p class="note__text">На пушного зверя (соболь, белка), лося, медведя, водоплавающую дичь. Использовались луки, самострелы, ловушки.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">03 · Оленеводство</p>
+                    <p class="note__title">Оленеводство</p>
+                    <p class="note__text">Особенно развито в северных и горных районах.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">04 · Собирательство</p>
+                    <p class="note__title">Собирательство</p>
+                    <p class="note__text">Заготовка кедрового ореха, ягод, лекарственных растений.</p>
+                  </li>
+                </ul>
+
+                <div class="zigzag" aria-label="Музейные экспонаты: зигзаг вдоль русла">
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_120327.webp" width="1600" height="1314" alt="Музейная экспозиция: чум и северный олень на фоне зимнего пейзажа" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">01 · Оленеводство</span><span class="zz__text">Музейная экспозиция: чум и северный олень на фоне зимнего пейзажа.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">01</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_121053.webp" width="1200" height="1600" alt="Музейная витрина: бурый медведь в диораме" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">02 · Охота</span><span class="zz__text">Музейная витрина: бурый медведь в диораме.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">02</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_121014.webp" width="1200" height="1600" alt="Музейная витрина: светлый пушной зверёк на ветке в зимней диораме" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">03 · Пушной промысел</span><span class="zz__text">Музейная витрина: светлый пушной зверёк на ветке в зимней диораме.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">03</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_120949.webp" width="1600" height="1200" alt="Музейная витрина: белый песец среди других чучел животных" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">04 · Пушной промысел</span><span class="zz__text">Музейная витрина: белый песец среди других чучел животных.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">04</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_121029.webp" width="1200" height="1600" alt="Музейная витрина: бурый пушной зверёк на коряге" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">05 · Пушной промысел</span><span class="zz__text">Музейная витрина: бурый пушной зверёк на коряге.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">05</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_121227.webp" width="1200" height="1600" alt="Музейная экспозиция: северный олень с ветвистыми рогами, на фоне картина с верблюдами" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">06 · Оленеводство</span><span class="zz__text">Музейная экспозиция: северный олень с ветвистыми рогами, на фоне картина с верблюдами.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">06</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_121010.webp" width="1200" height="1600" alt="Музейная экспозиция: белая полярная сова на пне" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">07 · Птицы</span><span class="zz__text">Музейная экспозиция: белая полярная сова на пне.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">07</span>
+                  </figure>
+                  <figure class="zz">
+                    <div class="zz__photo"><div class="ph"><img src="../assets/20260407_121328.webp" width="1200" height="1600" alt="Музейная витрина: рыжая лисица и белая сова среди чучел" loading="lazy" decoding="async"></div></div>
+                    <figcaption class="zz__note"><span class="zz__label">08 · Пушной промысел</span><span class="zz__text">Музейная витрина: рыжая лисица и белая сова среди чучел.</span></figcaption>
+                    <span class="zz__node" aria-hidden="true">08</span>
+                  </figure>
+                </div>
+
+                <h3 class="subhead">Сибирские татары</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">05 · Животноводство</p>
+                    <p class="note__title">Животноводство</p>
+                    <p class="note__text">В отличие от угров, татары разводили крупный рогатый скот, овец и лошадей. Коневодство было предметом особой гордости.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">06 · Земледелие</p>
+                    <p class="note__title">Земледелие</p>
+                    <p class="note__text">В южных частях бассейна Иртыша татары возделывали рожь, овес и ячмень, хотя рискованное земледелие часто страдало от заморозков.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">07 · Рыболовство</p>
+                    <p class="note__title">Рыболовство</p>
+                    <p class="note__text">Также играло огромную роль, особенно подледный лов неводами на крупных озерах и притоках Иртыша.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">08 · Торговля и извоз</p>
+                    <p class="note__title">Торговля и извоз</p>
+                    <p class="note__text">Сибирские татары исторически были посредниками между Россией и Средней Азией. Многие занимались перевозкой грузов (ямская гоньба) и кожевенным делом.</p>
+                  </li>
+                </ul>
+
+                <div class="gallery">
+                  <figure>
+                    <div class="ph"><img src="../assets/564544545.webp" width="1280" height="720" alt="Чёрно-белое архивное фото: улыбающийся рыбак держит над головой огромную рыбу" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Чёрно-белое архивное фото: улыбающийся рыбак держит над головой огромную рыбу</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/67545445.webp" width="788" height="550" alt="Чёрно-белое архивное фото: крестьяне убирают сено, лошадь с возом, мужчина на возу" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Чёрно-белое архивное фото: крестьяне убирают сено, лошадь с возом, мужчина на возу</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/skotovodstvo-v-kazachestve.webp" width="876" height="488" alt="Стадо коров на зелёном пастбище и два всадника" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Стадо коров на зелёном пастбище и два всадника</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/75c69505a5715405.webp" width="940" height="623" alt="Женщина в татарском костюме у прилавка с украшениями и сувенирами" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Женщина в татарском костюме у прилавка с украшениями и сувенирами</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="stop" id="remesla" data-stop="06" data-title="Ремёсла и искусство" aria-labelledby="remesla-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">06</span><span class="stop__meta">Остановка 06 · Стоянка мастеров</span></p>
+              <h2 class="stop__title" id="remesla-title">Ремёсла и искусство</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">Береста, мех, дерево, серебро и бархат — материал подсказывал и форму, и узор.</p>
+
+                <h3 class="subhead">Ханты и Манси</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Береста</p>
+                    <p class="note__title">Работа с берестой</p>
+                    <p class="note__text">Главное ремесло. Методом выскабливания на берестяных коробах (тисах) создаются контрастные узоры. Береста используется везде — от домашней утвари до масок для ритуалов.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Дерево и кость</p>
+                    <p class="note__title">Резьба по дереву и кости</p>
+                    <p class="note__text">Изготовление фигурок духов-покровителей, рукоятей ножей и музыкальных инструментов в форме птиц или зверей.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">03 · Мех</p>
+                    <p class="note__title">Меховая мозаика</p>
+                    <p class="note__text">Традиция сшивания контрастных кусочков меха оленя (белого и темного). Применяется для украшения обуви (кис) и одежды.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">04 · Жилища</p>
+                    <p class="note__title">Жилища</p>
+                    <p class="note__text">Зимние срубные дома с открытым очагом (чувалом), летние — берестяные чумы или каркасные постройки.</p>
+                  </li>
+                </ul>
+
+                <ol class="crafts" aria-label="Образцы ремёсел ханты и манси">
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/animiszm.webp" width="566" height="507" alt="Деревянная фигурка-идол с поднятыми руками (резьба по дереву)" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Образец 01</span><span class="craft__name">Резьба по дереву и кости</span><span class="craft__text">Фигурка духа-покровителя с поднятыми руками, вырезанная из дерева.</span></figcaption>
+                    </figure>
+                  </li>
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/chym.webp" width="1200" height="1600" alt="Музейная экспозиция: традиционное коническое жилище чум" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Образец 02</span><span class="craft__name">Жилища</span><span class="craft__text">Конический чум — летнее жилище из бересты или шкур.</span></figcaption>
+                    </figure>
+                  </li>
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/meh.webp" width="800" height="534" alt="Крупный план меховой мозаики: белый мех оленя с геометрическим орнаментом" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Образец 03</span><span class="craft__name">Меховая мозаика</span><span class="craft__text">Контрастные кусочки белого и тёмного меха оленя в геометрическом орнаменте.</span></figcaption>
+                    </figure>
+                  </li>
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/beresta.webp" width="1600" height="1220" alt="Женщина в народном костюме за работой с берестой, вокруг берестяные короба и туеса" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Образец 04</span><span class="craft__name">Работа с берестой</span><span class="craft__text">Берестяные короба и туеса с контрастными узорами, выскобленными на бересте.</span></figcaption>
+                    </figure>
+                  </li>
+                </ol>
+
+                <h3 class="subhead">Сибирские татары</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">05 · Кожа</p>
+                    <p class="note__title">Кожевенное дело</p>
+                    <p class="note__text">Мастерское изготовление мягких сапог (ичигов) с тиснением и аппликацией.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">06 · Ковёр</p>
+                    <p class="note__title">Ковроделие</p>
+                    <p class="note__text">Сибирские татары славятся безворсовыми коврами. Типичный узор — яркие крупные цветы (розы, шиповник) на глубоком черном фоне.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">07 · Золото</p>
+                    <p class="note__title">Золотое шитье и вышивка</p>
+                    <p class="note__text">Украшение бархатных тюбетеек и платьев золотыми нитями, бисером и жемчугом. Преобладает растительный орнамент (вьюны, лотосы).</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">08 · Серебро</p>
+                    <p class="note__title">Ювелирное ремесло</p>
+                    <p class="note__text">Работа с серебром и медью — создание массивных серег, браслетов и накосников (украшений для кос), которые часто имели чеканный узор.</p>
+                  </li>
+                </ul>
+
+                <ol class="crafts" aria-label="Образцы ремёсел сибирских татар">
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/kover.webp" width="1200" height="675" alt="Безворсовый ковёр с крупным геометрическим ромбовидным узором" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Ремесло 01</span><span class="craft__name">Ковроделие</span><span class="craft__text">Безворсовые ковры с яркими крупными цветами на глубоком чёрном фоне.</span></figcaption>
+                    </figure>
+                  </li>
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/vishivka.webp" width="720" height="462" alt="Бархатные головные уборы с золотой вышивкой на зелёном фоне" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Ремесло 02</span><span class="craft__name">Золотое шитьё и вышивка</span><span class="craft__text">Бархатные тюбетейки и платья, расшитые золотыми нитями, бисером и жемчугом.</span></figcaption>
+                    </figure>
+                  </li>
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph"><img src="../assets/yvelirka.webp" width="600" height="450" alt="Коллекция металлических украшений с монетами, подвесками и камнями" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Ремесло 03</span><span class="craft__name">Ювелирное ремесло</span><span class="craft__text">Массивные серьги, браслеты и накосники из серебра и меди с чеканным узором.</span></figcaption>
+                    </figure>
+                  </li>
+                  <li class="craft">
+                    <figure class="craft__fig">
+                      <div class="ph craft__ph craft__ph--koza"><img src="../assets/koza.webp" width="1600" height="1019" alt="Коллаж: кожаные сапоги с тиснёным растительным орнаментом" loading="lazy" decoding="async"></div>
+                      <figcaption class="craft__cap"><span class="craft__label">Ремесло 04</span><span class="craft__name">Кожевенное дело</span><span class="craft__text">Мягкие сапоги-ичиги с тиснением и аппликацией.</span></figcaption>
+                    </figure>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </section>
+
+          <section class="stop" id="yazyk" data-stop="07" data-title="Язык" aria-labelledby="yazyk-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">07</span><span class="stop__meta">Остановка 07 · Стоянка слова</span></p>
+              <h2 class="stop__title" id="yazyk-title">Язык</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <aside class="journal" aria-label="Запись в журнале">
+                  <p class="journal__label">Запись · 07</p>
+                  <p class="journal__text">Ситуация с языками в регионе уникальна тем, что здесь сталкиваются две разные языковые семьи:</p>
+                </aside>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Уральская семья</p>
+                    <p class="note__title">Хантыйский и мансийский языки</p>
+                    <p class="note__text">Входят в <strong>обско-угорскую группу</strong> уральской семьи, близки к венгерскому. Характеризуются высокой диалектной дробностью: у хантыйского выделяют <strong>западную и восточную</strong> группы с 13 диалектами.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Тюркская семья</p>
+                    <p class="note__title">Сибирско-татарский язык</p>
+                    <p class="note__text">Относится к <strong>тюркской семье.</strong> Он значительно отличается от казанского татарского обилием архаичных слов и заимствований из угорских языков.</p>
+                  </li>
+                </ul>
+              </div>
+
+              <aside class="stop__aside" aria-label="Полевая заметка">
+                <div class="fieldnote">
+                  <p class="fieldnote__label">Полевая заметка · 07</p>
+                  <p class="fieldnote__big">13</p>
+                  <p class="fieldnote__text">диалектов хантыйского языка объединяют западную и восточную группы.</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <section class="stop" id="ritualy" data-stop="08" data-title="Ритуалы" aria-labelledby="ritualy-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">08</span><span class="stop__meta">Остановка 08 · Священная стоянка</span></p>
+              <h2 class="stop__title" id="ritualy-title">Ритуалы жертвоприношения и почитания природы</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <p class="stop__lead">Почитание природы у обских угров и сибирских татар приняло разные формы — от лент на священных берёзах до молитв у Астаны.</p>
+
+                <h3 class="subhead">Ханты и Манси</h3>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Дары духам</p>
+                    <p class="note__title">«Подарки» духам (бескровные)</p>
+                    <p class="note__text">В священных местах (на островах, у необычных деревьев) вешают на ветки полоски ткани (натир), в углы которых завязывают монеты. Духу воды Вит-Хону могут «подарить» пищу, бросив её в реку перед началом сезона.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Поры</p>
+                    <p class="note__title">Кровавые жертвоприношения (Поры)</p>
+                    <p class="note__text">При совершении особо важных дел (болезнь, рождение ребенка, начало охоты) в жертву приносят животное (оленя, петуха, реже — лошадь).</p>
+                  </li>
+                </ul>
+
+                <aside class="rule" aria-label="Важное правило">
+                  <p class="rule__label">Важное правило</p>
+                  <p class="rule__text">Кровь и кости жертвенного животного никогда не выбрасываются просто так. Кости складывают в специальном месте, чтобы дух животного мог «возродиться».</p>
+                </aside>
+
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">03 · Медведь</p>
+                    <p class="note__title">Ритуал добычи медведя</p>
+                    <p class="note__text">При добыче медведя соблюдается строгий ритуал: шкуру снимают при всех, голову украшают, на нос кладут монеты, на пасть надевают берестяной намордник — чтобы задобрить дух зверя и обеспечить удачу в будущем.</p>
+                  </li>
+                </ul>
+
+                <div class="trio">
+                  <figure>
+                    <div class="ph"><img src="../assets/vetko.webp" width="1073" height="604" alt="Люди в национальной одежде повязывают ленты и подношения на берёзу в лесу" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Люди в национальной одежде повязывают ленты и подношения на берёзу в лесу</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/zertva.webp" width="500" height="334" alt="Группа людей в зимней одежде в заснеженном лесу и жертвенное животное на снегу" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Группа людей в зимней одежде в заснеженном лесу и жертвенное животное на снегу</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph ph--medved"><img src="../assets/medved.webp" width="960" height="720" alt="Голова медведя с открытой пастью, украшенная бисерными лентами" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Голова медведя с открытой пастью, украшенная бисерными лентами</figcaption>
+                  </figure>
+                </div>
+
+                <h3 class="subhead">Сибирские татары</h3>
+                <p class="prose">У сибирских татар языческие обряды почитания природы тесно переплелись с исламскими традициями, создав уникальную форму — «народный ислам».</p>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">04 · Астана</p>
+                    <p class="note__title">Почитание Астаны</p>
+                    <p class="note__text">Приходя к Астане, люди совершают молитву, просят о дожде или исцелении. Это форма почитания земли через память о предках. Здесь также оставляют подношения или совершают ритуал Курбан (принесение в жертву барана), мясо которого раздают нуждающимся.</p>
+                    <aside class="astana" aria-label="Пояснение">
+                      <span class="astana__label">Астана</span>
+                      <span class="astana__text">Астаны — захоронения святых миссионеров.</span>
+                    </aside>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">05 · Дождь</p>
+                    <p class="note__title">Обряды «вызывания дождя»</p>
+                    <p class="note__text">В засуху проводились коллективные моления на берегу реки, сопровождавшиеся обливанием друг друга водой и ритуальной трапезой.</p>
+                  </li>
+                </ul>
+
+                <div class="trio">
+                  <figure>
+                    <div class="ph"><img src="../assets/astana.webp" width="1200" height="900" alt="Каменный надгробный мавзолей (Астана) с арабской вязью, вокруг люди" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Каменный надгробный мавзолей (Астана) с арабской вязью, вокруг люди</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/dozd.webp" width="600" height="400" alt="Уличный обряд в деревне: люди в народных костюмах, женщина в красном платье и соломенное чучело" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Уличный обряд в деревне: люди в народных костюмах, женщина в красном платье и соломенное чучело</figcaption>
+                  </figure>
+                  <figure>
+                    <div class="ph"><img src="../assets/astana2.webp" width="1500" height="833" alt="Интерьер некрополя с надгробиями, покрытыми яркими тканями" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Интерьер некрополя с надгробиями, покрытыми яркими тканями</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Глубина: вопрос ===== -->
+    <section class="deep" aria-label="Вопрос перед последней остановкой">
+      <div class="wrap deep__inner">
+        <p class="deep__label">Глубина · Вопрос</p>
+        <p class="deep__question">Что помогает традиции оставаться живой?</p>
+        <p class="deep__after">Ответ — на последней остановке.</p>
+      </div>
+    </section>
+
+    <!-- ===== Часть 4: остановка 09 и финал ===== -->
+    <div class="band">
+      <div class="band__inner wrap">
+        <nav class="rail" aria-label="Маршрут по остановкам">
+          <p class="rail__title">Маршрут</p>
+          <ol class="rail__list">
+            <li><a class="rail__link" href="#vvedenie" data-stop="01"><span class="rail__num">01</span><span class="rail__name">Введение</span></a></li>
+            <li><a class="rail__link" href="#mirovozzrenie" data-stop="02"><span class="rail__num">02</span><span class="rail__name">Мировоззрение</span></a></li>
+            <li><a class="rail__link" href="#zhivotnye" data-stop="03"><span class="rail__num">03</span><span class="rail__name">Священные животные</span></a></li>
+            <li><a class="rail__link" href="#prazdniki" data-stop="04"><span class="rail__num">04</span><span class="rail__name">Праздники и обряды</span></a></li>
+            <li><a class="rail__link" href="#zanyatiya" data-stop="05"><span class="rail__num">05</span><span class="rail__name">Традиционные занятия</span></a></li>
+            <li><a class="rail__link" href="#remesla" data-stop="06"><span class="rail__num">06</span><span class="rail__name">Ремёсла и искусство</span></a></li>
+            <li><a class="rail__link" href="#yazyk" data-stop="07"><span class="rail__num">07</span><span class="rail__name">Язык</span></a></li>
+            <li><a class="rail__link" href="#ritualy" data-stop="08"><span class="rail__num">08</span><span class="rail__name">Ритуалы</span></a></li>
+            <li><a class="rail__link" href="#sokhranenie" data-stop="09"><span class="rail__num">09</span><span class="rail__name">Сохранение традиций</span></a></li>
+          </ol>
+          <ul class="rail__extra">
+            <li><a href="#zaklyuchenie">Заключение</a></li>
+            <li><a href="#istochniki">Источники</a></li>
+            <li><a href="creators.html">Создатели</a></li>
+          </ul>
+        </nav>
+
+        <div class="stops">
+
+          <section class="stop" id="sokhranenie" data-stop="09" data-title="Сохранение традиций" aria-labelledby="sokhranenie-title">
+            <header>
+              <p class="stop__kicker"><span class="stop__num">09</span><span class="stop__meta">Остановка 09 · Стоянка «Живая культура»</span></p>
+              <h2 class="stop__title" id="sokhranenie-title">Сохранение традиций народа</h2>
+            </header>
+            <div class="stop__grid">
+              <div class="stop__body">
+                <div class="outro">
+                  <p class="stop__lead">Сегодня традиции поддерживают школы, музеи, фестивали и каталоги нематериального наследия.</p>
+                  <figure class="outro__fig">
+                    <div class="ph outro__ph"><img src="../assets/hanti1.webp" width="581" height="581" alt="Молодая женщина в традиционном костюме сидит в деревянной лодке на фоне синего неба" loading="lazy" decoding="async"></div>
+                    <figcaption class="caption">Молодая женщина в традиционном костюме в деревянной лодке</figcaption>
+                  </figure>
+                </div>
+                <ul class="notes">
+                  <li class="note">
+                    <p class="note__label">01 · Югра</p>
+                    <p class="note__title">Работа в Югре</p>
+                    <p class="note__text">В Ханты-Мансийском автономном округе – Югре ведётся активная работа по сохранению культурного наследия: действуют школы Медвежьих игрищ, фольклорные ансамбли, музеи.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">02 · Наследие</p>
+                    <p class="note__title">Каталог нематериального наследия</p>
+                    <p class="note__text">В 2016 году обрядовый комплекс «Медвежьи игрища» внесён в Каталог нематериального культурного наследия народов России.</p>
+                  </li>
+                  <li class="note">
+                    <p class="note__label">03 · Праздники</p>
+                    <p class="note__title">Праздники каждый год</p>
+                    <p class="note__text">Традиционные праздники (Вороний день, День оленевода) проводятся ежегодно, привлекая как коренное население, так и туристов, способствуя межкультурному диалогу.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="final" id="zaklyuchenie" aria-labelledby="zaklyuchenie-title">
+            <p class="final__label">Финал маршрута</p>
+            <h2 class="final__title" id="zaklyuchenie-title">Заключение</h2>
+            <p class="final__text">Культура народов Обь-Иртышского бассейна — это живая система, в которой гармонично переплетаются древние верования, природная мудрость и адаптация к современным условиям. Их обряды, праздники, ремёсла и язык отражают глубокое уважение к природе, почитание предков и стремление к балансу между миром людей и духов. Сохранение этих традиций — не только вопрос этнической идентичности, но и вклад в мировое культурное разнообразие.</p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <section class="wrap footer__inner" id="istochniki" aria-labelledby="istochniki-title">
+      <div class="footer__head">
+        <p class="footer__label">Источники · 01–07</p>
+        <h2 class="footer__title" id="istochniki-title">Источники и маршрут</h2>
+      </div>
+      <div class="footer__grid">
+        <ol class="sources">
+          <li><a class="source" href="https://slib.ru/kraevedenie/etnograficheskie-stranichki/obryadovye-prazdniki-khanty-i-mansi" target="_blank" rel="noopener noreferrer"><span class="source__num">01</span><span class="source__body"><span class="source__name">Обрядовые праздники ханты и манси</span><span class="source__domain">slib.ru</span></span></a></li>
+          <li><a class="source" href="https://fedpress.ru/article/3111689" target="_blank" rel="noopener noreferrer"><span class="source__num">02</span><span class="source__body"><span class="source__name">ФедералПресс</span><span class="source__domain">fedpress.ru</span></span></a></li>
+          <li><a class="source" href="https://www.pripolar.ru/rukovodstvo_po_vizhivaniyu/mansi/" target="_blank" rel="noopener noreferrer"><span class="source__num">03</span><span class="source__body"><span class="source__name">Руководство по выживанию: манси</span><span class="source__domain">pripolar.ru</span></span></a></li>
+          <li><a class="source" href="https://ru.wikipedia.org/wiki/Медвежьи_игрища" target="_blank" rel="noopener noreferrer"><span class="source__num">04</span><span class="source__body"><span class="source__name">Медвежьи игрища</span><span class="source__domain">ru.wikipedia.org</span></span></a></li>
+          <li><a class="source" href="https://www.reutersconnect.com/item/indigenous-khanty-and-mansi-preserve-ancient-traditions-in-siberia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwMUdXU1lK" target="_blank" rel="noopener noreferrer"><span class="source__num">05</span><span class="source__body"><span class="source__name">Indigenous Khanty and Mansi preserve ancient traditions in Siberia</span><span class="source__domain">reutersconnect.com</span></span></a></li>
+          <li><a class="source" href="https://cyberleninka.ru/article/n/elementy-duhovnoy-kultury-obskih-ugrov" target="_blank" rel="noopener noreferrer"><span class="source__num">06</span><span class="source__body"><span class="source__name">Элементы духовной культуры обских угров</span><span class="source__domain">cyberleninka.ru</span></span></a></li>
+          <li><a class="source" href="https://research-journal.org/archive/5-12-2013-may/cult-of-bear-and-holiday-of-bear-in-hanty-ana-mansi-culture" target="_blank" rel="noopener noreferrer"><span class="source__num">07</span><span class="source__body"><span class="source__name">Культ медведя и медвежий праздник хантов и манси</span><span class="source__domain">research-journal.org</span></span></a></li>
+        </ol>
+        <div class="footer__side">
+          <p class="footer__side-label">Дальше по тропе</p>
+          <ul class="footer__links">
+            <li><a href="#top">Наверх <span aria-hidden="true">↑</span></a></li>
+            <li><a href="creators.html">Создатели</a></li>
+            <li><a href="#marshrut">К маршруту</a></li>
+          </ul>
+          <p class="footer__brand">Речная тропа</p>
+        </div>
+      </div>
+    </section>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

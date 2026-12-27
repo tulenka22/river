@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Сравнение четырёх вариантов редизайна сайта «Культура, традиции и обряды народов Обь-Иртышского бассейна»: превью, характеристики, палитры и ссылки на макеты.">
+<title>Редизайн сайта — 4 варианта на выбор</title>
+<style>
+  :root {
+    --bg: #f3f3ef;
+    --surface: #ffffff;
+    --ink: #181816;
+    --text: #33332e;
+    --muted: #62625b;
+    --line: #e2e2db;
+    --line-soft: #ecece6;
+    --chip-bg: rgba(20, 20, 18, .78);
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding-inline: clamp(16px, 4vw, 40px);
+  }
+
+  /* ---------- Шапка ---------- */
+  .page-head { padding-block: clamp(28px, 5vw, 56px) clamp(18px, 2.5vw, 28px); }
+
+  .kicker {
+    margin: 0 0 12px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  h1 {
+    margin: 0;
+    max-width: 30ch;
+    font-size: clamp(1.65rem, 3.6vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .instruction {
+    margin: clamp(18px, 2.5vw, 26px) 0 0;
+    max-width: 76ch;
+    padding: 14px 18px;
+    background: #eaeae4;
+    border-left: 3px solid var(--ink);
+    border-radius: 0 10px 10px 0;
+    font-size: clamp(.95rem, 1.1vw, 1.02rem);
+    line-height: 1.55;
+    color: var(--text);
+  }
+
+  /* ---------- Сетка вариантов ---------- */
+  main { padding-bottom: clamp(32px, 5vw, 56px); }
+
+  .variants {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(16px, 2.2vw, 28px);
+  }
+
+  @media (min-width: 980px) {
+    .variants { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(14px, 1.6vw, 20px);
+    min-width: 0;
+    padding: clamp(16px, 2vw, 26px);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(24, 24, 22, .04), 0 12px 30px -24px rgba(24, 24, 22, .3);
+  }
+
+  .card__title {
+    margin: 0;
+    font-size: clamp(1.3rem, 2vw, 1.62rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  .card__num { color: var(--muted); font-weight: 600; }
+
+  .card__lead {
+    margin: 10px 0 0;
+    font-size: .94rem;
+    line-height: 1.56;
+    color: var(--text);
+  }
+
+  /* ---------- Превью ---------- */
+  .previews { display: grid; gap: 10px; min-width: 0; }
+
+  .shot {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    background: #e9e9e4;
+    border: 1px solid var(--line-soft);
+    text-decoration: none;
+  }
+
+  .shot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform .45s ease;
+  }
+
+  .shot:hover img { transform: scale(1.02); }
+
+  .shot--hero { aspect-ratio: 1440 / 1000; border-radius: 10px; }
+
+  .shot-row { display: flex; gap: 10px; align-items: stretch; min-width: 0; }
+
+  .shot--mobile,
+  .shot--creators {
+    height: clamp(160px, 26vw, 232px);
+    border-radius: 9px;
+  }
+
+  .shot--mobile { flex: 0 0 auto; aspect-ratio: 390 / 844; }
+  .shot--creators { flex: 1 1 auto; min-width: 0; }
+
+  .shot__tag {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--chip-bg);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: .02em;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+
+  /* ---------- Характеристики ---------- */
+  .specs {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 6px 14px;
+    margin: 0;
+    font-size: .87rem;
+    line-height: 1.5;
+  }
+
+  .specs dt { color: var(--muted); }
+  .specs dd { margin: 0; min-width: 0; }
+
+  @media (max-width: 480px) {
+    .specs { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .specs dt {
+      margin-top: 8px;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .specs dt:first-child { margin-top: 0; }
+    .specs dd { margin-bottom: 2px; }
+  }
+
+  /* ---------- Палитра ---------- */
+  .palette {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    margin: 0;
+    padding: 10px 0 0;
+    list-style: none;
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .palette__item { display: inline-flex; align-items: center; gap: 6px; }
+
+  .swatch {
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1px rgba(24, 24, 22, .16);
+  }
+
+  .palette__hex {
+    font-family: var(--mono);
+    font-size: .72rem;
+    letter-spacing: .01em;
+    color: #4c4c46;
+  }
+
+  /* ---------- Кнопки ---------- */
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: auto 0 0;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 9px 14px;
+    border: 1px solid #d4d4cd;
+    border-radius: 9px;
+    background: #fff;
+    color: var(--ink);
+    font-size: .85rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+  }
+
+  .btn:hover { background: #f2f2ee; border-color: #c3c3bb; }
+
+  .btn--primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .btn--primary:hover { background: #30302c; border-color: #30302c; color: #fff; }
+
+  .btn--ghost { border-style: dashed; color: #4b4b45; }
+  .btn--ghost:hover { background: #f7f7f4; }
+
+  /* ---------- Сравнительная таблица ---------- */
+  .compare { margin-top: clamp(36px, 5vw, 60px); }
+
+  .compare__title {
+    margin: 0 0 14px;
+    font-size: clamp(1.3rem, 2.1vw, 1.7rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: .83rem;
+    line-height: 1.45;
+  }
+
+  .compare-table col.col-param { width: 152px; }
+
+  .compare-table thead th,
+  .compare-table tbody th,
+  .compare-table td {
+    padding: 12px 14px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .compare-table thead th {
+    background: #f7f7f4;
+    border-bottom-color: var(--line);
+    font-size: .8rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .compare-table thead th span {
+    display: block;
+    margin-top: 2px;
+    font-size: .74rem;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .compare-table thead th:first-child,
+  .compare-table tbody th {
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .compare-table tbody tr:last-child th,
+  .compare-table tbody tr:last-child td { border-bottom: 0; }
+
+  @media (max-width: 900px) {
+    .compare-table { display: block; table-layout: auto; }
+    .compare-table colgroup,
+    .compare-table thead { display: none; }
+
+    .compare-table tbody,
+    .compare-table tr,
+    .compare-table th,
+    .compare-table td { display: block; width: 100%; }
+
+    .compare-table tr {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .compare-table tbody tr:last-child { border-bottom: 0; }
+
+    .compare-table tbody th {
+      padding: 0 0 8px;
+      border: 0;
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .compare-table td { padding: 0; border: 0; }
+    .compare-table td + td { margin-top: 10px; }
+
+    .compare-table td::before {
+      content: attr(data-label);
+      display: block;
+      margin-bottom: 1px;
+      font-size: .72rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+  }
+
+  /* ---------- Примечание ---------- */
+  .note {
+    margin: clamp(22px, 3vw, 30px) 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: .84rem;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<header class="page-head">
+  <div class="wrap">
+    <p class="kicker">Редизайн · 4 варианта</p>
+    <h1>Редизайн сайта „Культура, традиции и обряды народов Обь-Иртышского бассейна“ — 4 варианта на выбор</h1>
+    <p class="instruction">Откройте варианты, выберите номер и напишите его в чат — выбранный вариант перенесём в репозиторий и опубликуем на GitHub Pages. Сейчас ничего не опубликовано, репозиторий не изменён.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="variants">
+
+    <!-- ============ ВАРИАНТ 1 ============ -->
+    <article class="card" id="variant-1" aria-labelledby="v1-title">
+      <header class="card__head">
+        <h2 class="card__title" id="v1-title"><span class="card__num">Вариант 1</span> · Северный альманах</h2>
+        <p class="card__lead">Светлый журнальный альманах на тёплой бумаге: антиква Playfair Display в заголовках, книжный PT Serif в тексте и Golos Text в интерфейсе. Девять глав с липкой рельсой-содержанием, прогрессом чтения и маргинальными заметками N.B.</p>
+      </header>
+
+      <div class="previews">
+        <a class="shot shot--hero" href="variant-1/index.html" target="_blank" rel="noopener">
+          <img src="screens/preview/v1-hero-1440.jpg" alt="Вариант 1 «Северный альманах»: первый экран главной — тёплая бумага, крупный заголовок и фотография таёжной реки" width="1440" height="1000">
+          <span class="shot__tag">Главная · 1440</span>
+        </a>
+        <div class="shot-row">
+          <a class="shot shot--mobile" href="variant-1/index.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v1-mobile-390.jpg" alt="Вариант 1 «Северный альманах» на экране 390 px: обложка главной с заголовком" width="390" height="844">
+            <span class="shot__tag">390 px</span>
+          </a>
+          <a class="shot shot--creators" href="variant-1/creators.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v1-creators-720.jpg" alt="Вариант 1 «Северный альманах»: страница «Создатели» с портретом участника" width="720" height="450">
+            <span class="shot__tag">Создатели</span>
+          </a>
+        </div>
+      </div>
+
+      <dl class="specs">
+        <dt>Тема</dt><dd>Светлая, тёплая бумага</dd>
+        <dt>Шрифты</dt><dd>Playfair Display + PT Serif + Golos Text</dd>
+        <dt>Главная фишка</dt><dd>Липкая рельса-содержание, прогресс чтения, заметки N.B. на полях</dd>
+        <dt>JS</dt><dd>1983 Б — прогресс чтения и активная глава</dd>
+      </dl>
+
+      <ul class="palette" aria-label="Палитра варианта 1">
+        <li class="palette__item"><span class="swatch" style="background:#F2EBDD" title="#F2EBDD — тёплая бумага"></span><span class="palette__hex">#F2EBDD</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#FBF7EE" title="#FBF7EE — светлый лист"></span><span class="palette__hex">#FBF7EE</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#1E1B16" title="#1E1B16 — чернила"></span><span class="palette__hex">#1E1B16</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#2D5A4C" title="#2D5A4C — хвойный зелёный"></span><span class="palette__hex">#2D5A4C</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#A44128" title="#A44128 — глиняный красный"></span><span class="palette__hex">#A44128</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#D07A5E" title="#D07A5E — светлая глина"></span><span class="palette__hex">#D07A5E</span></li>
+      </ul>
+
+      <p class="actions">
+        <a class="btn btn--primary" href="variant-1/index.html" target="_blank" rel="noopener">Открыть главную →</a>
+        <a class="btn" href="variant-1/creators.html" target="_blank" rel="noopener">Открыть „Создателей“ →</a>
+        <a class="btn btn--ghost" href="screens/preview/v1-full-1440.jpg" target="_blank" rel="noopener">Полный скрин 1440</a>
+      </p>
+    </article>
+
+    <!-- ============ ВАРИАНТ 2 ============ -->
+    <article class="card" id="variant-2" aria-labelledby="v2-title">
+      <header class="card__head">
+        <h2 class="card__title" id="v2-title"><span class="card__num">Вариант 2</span> · Очаг</h2>
+        <p class="card__lead">Тёмная иммерсивная экспозиция из девяти залов 01–09: Unbounded в заголовках, Manrope в тексте, огненный и соломенный акценты на угольном фоне. Оглавление открывается диалогом с миниатюрами, а по залам ведёт вертикальная рельса с прогрессом.</p>
+      </header>
+
+      <div class="previews">
+        <a class="shot shot--hero" href="variant-2/index.html" target="_blank" rel="noopener">
+          <img src="screens/preview/v2-hero-1440.jpg" alt="Вариант 2 «Очаг»: первый экран главной — тёмная экспозиция, крупный заголовок и фото мужчины с бубном" width="1440" height="1000">
+          <span class="shot__tag">Главная · 1440</span>
+        </a>
+        <div class="shot-row">
+          <a class="shot shot--mobile" href="variant-2/index.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v2-mobile-390.jpg" alt="Вариант 2 «Очаг» на экране 390 px: тёмная обложка главной" width="390" height="844">
+            <span class="shot__tag">390 px</span>
+          </a>
+          <a class="shot shot--creators" href="variant-2/creators.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v2-creators-720.jpg" alt="Вариант 2 «Очаг»: страница «Создатели» с чёрно-белыми портретами" width="720" height="450">
+            <span class="shot__tag">Создатели</span>
+          </a>
+        </div>
+      </div>
+
+      <dl class="specs">
+        <dt>Тема</dt><dd>Тёмная, уголь и огонь</dd>
+        <dt>Шрифты</dt><dd>Unbounded + Manrope</dd>
+        <dt>Главная фишка</dt><dd>Диалог-оглавление с миниатюрами, залы 01–09, рельса и прогресс</dd>
+        <dt>JS</dt><dd>2191 Б — диалог-оглавление, активный зал, прогресс</dd>
+      </dl>
+
+      <ul class="palette" aria-label="Палитра варианта 2">
+        <li class="palette__item"><span class="swatch" style="background:#0E0D0B" title="#0E0D0B — уголь"></span><span class="palette__hex">#0E0D0B</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#1B1814" title="#1B1814 — тёмная поверхность"></span><span class="palette__hex">#1B1814</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#3A3228" title="#3A3228 — линия"></span><span class="palette__hex">#3A3228</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#EFE6D6" title="#EFE6D6 — тёплый свет"></span><span class="palette__hex">#EFE6D6</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#E0663A" title="#E0663A — огонь"></span><span class="palette__hex">#E0663A</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#E0B05E" title="#E0B05E — солома"></span><span class="palette__hex">#E0B05E</span></li>
+      </ul>
+
+      <p class="actions">
+        <a class="btn btn--primary" href="variant-2/index.html" target="_blank" rel="noopener">Открыть главную →</a>
+        <a class="btn" href="variant-2/creators.html" target="_blank" rel="noopener">Открыть „Создателей“ →</a>
+        <a class="btn btn--ghost" href="screens/preview/v2-full-1440.jpg" target="_blank" rel="noopener">Полный скрин 1440</a>
+      </p>
+    </article>
+
+    <!-- ============ ВАРИАНТ 3 ============ -->
+    <article class="card" id="variant-3" aria-labelledby="v3-title">
+      <header class="card__head">
+        <h2 class="card__title" id="v3-title"><span class="card__num">Вариант 3</span> · Реестр</h2>
+        <p class="card__lead">Строгий белый минимализм: Onest в заголовках и тексте, моноширинный IBM Plex Mono для меток и служебных строк, тонкие линейки и много воздуха. Навигация — «Указатель» сеткой 3×3, а фотографии собраны в контакт-листы.</p>
+      </header>
+
+      <div class="previews">
+        <a class="shot shot--hero" href="variant-3/index.html" target="_blank" rel="noopener">
+          <img src="screens/preview/v3-hero-1440.jpg" alt="Вариант 3 «Реестр»: первый экран главной — белый минимализм, крупный заголовок и фото женщины в традиционном костюме" width="1440" height="1000">
+          <span class="shot__tag">Главная · 1440</span>
+        </a>
+        <div class="shot-row">
+          <a class="shot shot--mobile" href="variant-3/index.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v3-mobile-390.jpg" alt="Вариант 3 «Реестр» на экране 390 px: белая обложка главной" width="390" height="844">
+            <span class="shot__tag">390 px</span>
+          </a>
+          <a class="shot shot--creators" href="variant-3/creators.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v3-creators-720.jpg" alt="Вариант 3 «Реестр»: страница «Создатели» с двумя портретами" width="720" height="450">
+            <span class="shot__tag">Создатели</span>
+          </a>
+        </div>
+      </div>
+
+      <dl class="specs">
+        <dt>Тема</dt><dd>Светлая, строгий белый</dd>
+        <dt>Шрифты</dt><dd>Onest + IBM Plex Mono</dd>
+        <dt>Главная фишка</dt><dd>Указатель 3×3, контакт-листы фото, маргинальные примечания</dd>
+        <dt>JS</dt><dd>1451 Б — прогресс чтения и подсветка «Указателя»</dd>
+      </dl>
+
+      <ul class="palette" aria-label="Палитра варианта 3">
+        <li class="palette__item"><span class="swatch" style="background:#FAFAF8" title="#FAFAF8 — белый лист"></span><span class="palette__hex">#FAFAF8</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#FFFFFF" title="#FFFFFF — поверхность"></span><span class="palette__hex">#FFFFFF</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#111111" title="#111111 — чёрный"></span><span class="palette__hex">#111111</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#5A5A55" title="#5A5A55 — серый"></span><span class="palette__hex">#5A5A55</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#C8321E" title="#C8321E — красный"></span><span class="palette__hex">#C8321E</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#0B5570" title="#0B5570 — синий"></span><span class="palette__hex">#0B5570</span></li>
+      </ul>
+
+      <p class="actions">
+        <a class="btn btn--primary" href="variant-3/index.html" target="_blank" rel="noopener">Открыть главную →</a>
+        <a class="btn" href="variant-3/creators.html" target="_blank" rel="noopener">Открыть „Создателей“ →</a>
+        <a class="btn btn--ghost" href="screens/preview/v3-full-1440.jpg" target="_blank" rel="noopener">Полный скрин 1440</a>
+      </p>
+    </article>
+
+    <!-- ============ ВАРИАНТ 4 ============ -->
+    <article class="card" id="variant-4" aria-labelledby="v4-title">
+      <header class="card__head">
+        <h2 class="card__title" id="v4-title"><span class="card__num">Вариант 4</span> · Речная тропа</h2>
+        <p class="card__lead">Сюжетный лонгрид-путешествие: Literata в заголовках и тексте, IBM Plex Sans в интерфейсе, спокойная серо-бирюзовая гамма. Девять остановок вдоль реки, лента «Маршрут», липкая рельса остановок и тёмные врезки-«глубины» с цитатами и вопросами.</p>
+      </header>
+
+      <div class="previews">
+        <a class="shot shot--hero" href="variant-4/index.html" target="_blank" rel="noopener">
+          <img src="screens/preview/v4-hero-1440.jpg" alt="Вариант 4 «Речная тропа»: первый экран главной — тёмно-бирюзовая обложка с заголовком и фото оленьей упряжки" width="1440" height="1000">
+          <span class="shot__tag">Главная · 1440</span>
+        </a>
+        <div class="shot-row">
+          <a class="shot shot--mobile" href="variant-4/index.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v4-mobile-390.jpg" alt="Вариант 4 «Речная тропа» на экране 390 px: обложка главной" width="390" height="844">
+            <span class="shot__tag">390 px</span>
+          </a>
+          <a class="shot shot--creators" href="variant-4/creators.html" target="_blank" rel="noopener">
+            <img src="screens/preview/v4-creators-720.jpg" alt="Вариант 4 «Речная тропа»: страница «Создатели» с портретами участников" width="720" height="450">
+            <span class="shot__tag">Создатели</span>
+          </a>
+        </div>
+      </div>
+
+      <dl class="specs">
+        <dt>Тема</dt><dd>Светлая, серо-бирюзовая</dd>
+        <dt>Шрифты</dt><dd>Literata + IBM Plex Sans</dd>
+        <dt>Главная фишка</dt><dd>Маршрут из 9 остановок, рельса остановок, врезки-«глубины»</dd>
+        <dt>JS</dt><dd>2631 Б — активная остановка, прогресс, якорь после загрузки шрифтов</dd>
+      </dl>
+
+      <ul class="palette" aria-label="Палитра варианта 4">
+        <li class="palette__item"><span class="swatch" style="background:#D6E2DF" title="#D6E2DF — серо-бирюзовый"></span><span class="palette__hex">#D6E2DF</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#EEF3EF" title="#EEF3EF — светлый лист"></span><span class="palette__hex">#EEF3EF</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#102F36" title="#102F36 — тёмный хвойный"></span><span class="palette__hex">#102F36</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#123E47" title="#123E47 — глубина"></span><span class="palette__hex">#123E47</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#0B5560" title="#0B5560 — бирюзовый"></span><span class="palette__hex">#0B5560</span></li>
+        <li class="palette__item"><span class="swatch" style="background:#A44227" title="#A44227 — глиняный"></span><span class="palette__hex">#A44227</span></li>
+      </ul>
+
+      <p class="actions">
+        <a class="btn btn--primary" href="variant-4/index.html" target="_blank" rel="noopener">Открыть главную →</a>
+        <a class="btn" href="variant-4/creators.html" target="_blank" rel="noopener">Открыть „Создателей“ →</a>
+        <a class="btn btn--ghost" href="screens/preview/v4-full-1440.jpg" target="_blank" rel="noopener">Полный скрин 1440</a>
+      </p>
+    </article>
+
+  </div>
+
+  <section class="compare" aria-labelledby="compare-title">
+    <h2 class="compare__title" id="compare-title">Сравнение вариантов</h2>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <colgroup>
+          <col class="col-param">
+          <col><col><col><col>
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">Параметр</th>
+            <th scope="col">Вариант 1<span>Северный альманах</span></th>
+            <th scope="col">Вариант 2<span>Очаг</span></th>
+            <th scope="col">Вариант 3<span>Реестр</span></th>
+            <th scope="col">Вариант 4<span>Речная тропа</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Тема</th>
+            <td data-label="Вариант 1 · Северный альманах">Светлая, тёплая бумага</td>
+            <td data-label="Вариант 2 · Очаг">Тёмная, уголь и огонь</td>
+            <td data-label="Вариант 3 · Реестр">Светлая, строгий белый</td>
+            <td data-label="Вариант 4 · Речная тропа">Светлая, серо-бирюзовая</td>
+          </tr>
+          <tr>
+            <th scope="row">Шрифты</th>
+            <td data-label="Вариант 1 · Северный альманах">Playfair Display + PT Serif + Golos Text</td>
+            <td data-label="Вариант 2 · Очаг">Unbounded + Manrope</td>
+            <td data-label="Вариант 3 · Реестр">Onest + IBM Plex Mono</td>
+            <td data-label="Вариант 4 · Речная тропа">Literata + IBM Plex Sans</td>
+          </tr>
+          <tr>
+            <th scope="row">Навигация</th>
+            <td data-label="Вариант 1 · Северный альманах">Липкая рельса «Содержание» 01–09 и строка прогресса чтения</td>
+            <td data-label="Вариант 2 · Очаг">Диалог-оглавление с миниатюрами и рельса залов 01–09</td>
+            <td data-label="Вариант 3 · Реестр">«Указатель» сеткой 3×3 и контакт-листы фотографий</td>
+            <td data-label="Вариант 4 · Речная тропа">Лента «Маршрут» из 9 остановок и липкая рельса остановок</td>
+          </tr>
+          <tr>
+            <th scope="row">«Важное правило»</th>
+            <td data-label="Вариант 1 · Северный альманах">Светлая карточка-заметка на полях с красной линией слева и курсивом</td>
+            <td data-label="Вариант 2 · Очаг">Полноширинная огненная панель с соломенными линиями сверху и снизу</td>
+            <td data-label="Вариант 3 · Реестр">Чёрная карточка с красной линией слева и крупным белым текстом</td>
+            <td data-label="Вариант 4 · Речная тропа">Тёмно-бирюзовая панель-«глубина» с центрированным курсивом</td>
+          </tr>
+          <tr>
+            <th scope="row">JS</th>
+            <td data-label="Вариант 1 · Северный альманах">1983 Б</td>
+            <td data-label="Вариант 2 · Очаг">2191 Б</td>
+            <td data-label="Вариант 3 · Реестр">1451 Б</td>
+            <td data-label="Вариант 4 · Речная тропа">2631 Б</td>
+          </tr>
+          <tr>
+            <th scope="row">Настроение</th>
+            <td data-label="Вариант 1 · Северный альманах">Тихий журнальный альманах, бумага и чернила</td>
+            <td data-label="Вариант 2 · Очаг">Ночная иммерсивная экспозиция, сцена за сценой</td>
+            <td data-label="Вариант 3 · Реестр">Сухой архивный реестр: точность, линейки, воздух</td>
+            <td data-label="Вариант 4 · Речная тропа">Дорожный дневник вдоль Оби и Иртыша, спокойное погружение</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Все варианты: один и тот же контент, 0 переполнений на 360–1440, alt у всех фото, якоря на section, работают без JS; данные — сжатые WebP (assets/), оригинальный сайт не тронут.</p>
+  </section>
+
+</main>
+
+</body>
+</html>
